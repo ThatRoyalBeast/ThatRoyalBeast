@@ -36,16 +36,17 @@
 
   <div align="center">
     <p>I love cuddles, piles, do whatever you want even if I'm with people, shoutout to my cuddlers — just don't do anything that'll irritate me on purpose, and try not to cover my skins.</p>
-    <p>I enjoy hangouts and crowds.<p>
-    <p>Do not cover me even if you're a friend, if i ever want to be covered, i will come to you.<p>
+    <p>I enjoy hangouts and crowds.</p>
+    <p>Do not cover me even if you're a friend, if i ever want to be covered, i will come to you.</p>
     <p>Whisper to interact, there's a small chance i might see your public message.</p>
     <p>I adore waking up to whispers, you are open to send any including rants and venting but excluding advertisements, spam is okay because of the new tabs.</p>
     <p>Don't expect a response out of me all the time, but i will respond if i want to.<p>
-    <p>Away From Keyboard/Off-tab a lot of the time, this doesn't mean always as i could be texting friends in party/whispers or making a skin; sleep emote doesn't always mean i'm busy.<p>
-    <p>I'd appreciate if you don't ask to rolepay with me or even think i will.<p>
+    <p>Away From Keyboard/Off-tab a lot of the time, this doesn't mean always as i could be texting friends in party/whispers or making a skin; sleep emote doesn't always mean i'm busy.</p>
+    <p>I'd appreciate if you don't ask to rolepay with me or even think i will.</p>
     <p>Don't assume i'll give you attention for wearing a Belle skin.<p>
-    <p>I ignore all advertisements in my whispers, especially ones begging for assistance with their build limit, i'm not the guy for this.<p>
-    <p>I don't like to see my pony alone, please come up and cuddle/sit behind me! Don't cover my skins.<p>
+    <p>If i'm not there at the spot, i've either disconnected or i have went somewhere else to meet up with a friend, either way, i will eventually return.</p>
+    <p>I ignore all advertisements in my whispers, especially ones begging for assistance with their build limit, i'm not the guy for this.</p>
+    <p>I don't like to see my pony alone, please come up and cuddle/sit behind me! Don't cover my skins.</p>
     <p>Copying me and/or my friends (non-consensual) with the knowledge of this action being strongly looked down upon is an awful action to do, refrain from doing this.</p>
   </div>
 </details>
