@@ -35,9 +35,9 @@
   <summary><ins>Pony Town</ins></summary>
 
   <div align="center">
-    <p>I love cuddles, piles, do whatever you want even if I'm with people, shoutout to my cuddlers — just don't do anything that'll irritate me on purpose, and try not to cover my Beast cosplay for prolonged periods of time.</p>
-    <p>I enjoy hangouts and crowds, and i also don't like to see my pony alone.<p>
-    <p>(EXCLUDING MY BEAST COSPLAY) Covering me is fine by friends or if it's for cuddle purposes by strangers.<p>
+    <p>I love cuddles, piles, do whatever you want even if I'm with people, shoutout to my cuddlers — just don't do anything that'll irritate me on purpose, and try not to cover my skins.</p>
+    <p>I enjoy hangouts and crowds.<p>
+    <p>Do not cover me even if you're a friend, if i ever want to be covered, i will come to you.<p>
     <p>Whisper to interact, there's a small chance i might see your public message.</p>
     <p>I adore waking up to whispers, you are open to send any including rants and venting but excluding advertisements, spam is okay because of the new tabs.</p>
     <p>Don't expect a response out of me all the time, but i will respond if i want to.<p>
@@ -45,7 +45,7 @@
     <p>I'd appreciate if you don't ask to rolepay with me or even think i will.<p>
     <p>Don't assume i'll give you attention for wearing a Belle skin.<p>
     <p>I ignore all advertisements in my whispers, especially ones begging for assistance with their build limit, i'm not the guy for this.<p>
-    <p>I don't like to see my pony alone, please come up and cuddle/sit behind me! Don't cover my skins.
+    <p>I don't like to see my pony alone, please come up and cuddle/sit behind me! Don't cover my skins.<p>
     <p>Copying me and/or my friends (non-consensual) with the knowledge of this action being strongly looked down upon is an awful action to do, refrain from doing this.</p>
   </div>
 </details>
