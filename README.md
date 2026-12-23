@@ -63,7 +63,6 @@
     <p>I will speak my mind if i'm talking with you, both good and bad.</p>
     <p>Jealous with my close buddies and favourite fictional characters + media.</p>
     <p>Platonically loving & affectionate with friends i'm comfortable being like that with.</p>
-    <p>Might follow you around like i'm your shadow if i'm content with you, just tell me if it makes you uncomfortable and i'll stop.</p>
     <p>I push myself away from people at times even if i like you, this can be for numerous reasons.</p>
     <p>Mixed signals when i don't know whether i like you or not.</p>
     <p>Realist, Open-minded, straightforward, leader, honest.<p>
