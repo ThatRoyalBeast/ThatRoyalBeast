@@ -58,10 +58,9 @@
   <div align="center">
     <p>I bite, always interact with EXTREME caution.</p>
     <p>Confrontational and can become hostile towards you.</p>
-    <p>I say "I love you"/"Love you" in a non-romantic manner, please don't mistake it as anything but platonic.</p>
-    <p>Due to me being paternal, be warned that i do have fatherly behaviours and attitudes.</p>
+    <p>Be warned that i do have paternal/fatherly behaviours and attitudes.</p>
     <p>I will speak my mind if i'm talking with you, both good and bad.</p>
-    <p>Jealous with my close buddies and favourite fictional characters + media.</p>
+    <p>Jealous with my close buddies.</p>
     <p>Platonically loving & affectionate with friends i'm comfortable being like that with.</p>
     <p>I push myself away from people at times even if i like you, this can be for numerous reasons.</p>
     <p>Mixed signals when i don't know whether i like you or not.</p>
@@ -78,7 +77,7 @@
 <summary><ins>⚠️ Do Not Befriend ⚠️</ins></summary>
 
 <div align="center">
-  <p>Under 13 years old, older than 30 years old.</p>
+  <p>Under 14 years old, older than 30 years old.</p>
   <p>You support Copy Town.</p>
   <p>Loves the colour blue as much as i do, i will not like you and we won't get along.</p>
   <p>Art thiefs and people who trace and post it publicly.</p>
